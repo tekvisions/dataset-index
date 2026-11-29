@@ -2,7 +2,7 @@
 
 > The Dataset Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-11-28T17:49:21.721641+00:00
+Snapshot collected: 2026-11-29T18:18:51.783275+00:00
 Current catalog records: 252
 
 ## Sources and interpretation
@@ -41,6 +41,7 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [lk-geimfari/mimesis](https://dataset.kymatalabs.com/p/lk-geimfari-mimesis/) — Synthetic Data
 - [torchgeo/torchgeo](https://dataset.kymatalabs.com/p/torchgeo-torchgeo/) — Versioning & Frameworks
 - [liuruoze/EasyPR](https://dataset.kymatalabs.com/p/liuruoze-easypr/) — Versioning & Frameworks
+- [OpenCSGs/csghub](https://dataset.kymatalabs.com/p/opencsgs-csghub/) — Versioning & Frameworks
 - [Belval/TextRecognitionDataGenerator](https://dataset.kymatalabs.com/p/belval-textrecognitiondatagenerator/) — Synthetic Data
 - [RUC-NLPIR/FlashRAG](https://dataset.kymatalabs.com/p/ruc-nlpir-flashrag/) — Augmentation
 - [sdv-dev/SDV](https://dataset.kymatalabs.com/p/sdv-dev-sdv/) — Synthetic Data
@@ -48,20 +49,19 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [argilla-io/distilabel](https://dataset.kymatalabs.com/p/argilla-io-distilabel/) — Synthetic Data
 - [logpai/loghub](https://dataset.kymatalabs.com/p/logpai-loghub/) — Collections & Hubs
 - [tensorflow/datasets](https://dataset.kymatalabs.com/p/tensorflow-datasets/) — Collections & Hubs
-- [OpenCSGs/csghub](https://dataset.kymatalabs.com/p/opencsgs-csghub/) — Versioning & Frameworks
-- [WebBreacher/WhatsMyName](https://dataset.kymatalabs.com/p/webbreacher-whatsmyname/) — Versioning & Frameworks
-- [hitsz-ids/synthetic-data-generator](https://dataset.kymatalabs.com/p/hitsz-ids-synthetic-data-generator/) — Synthetic Data
-- [yatengLG/ISAT_with_segment_anything](https://dataset.kymatalabs.com/p/yatenglg-isat-with-segment-anything/) — Labeling & Annotation
 - [axoviq-ai/synthadoc](https://dataset.kymatalabs.com/p/axoviq-ai-synthadoc/) — Synthetic Data
+- [yatengLG/ISAT_with_segment_anything](https://dataset.kymatalabs.com/p/yatenglg-isat-with-segment-anything/) — Labeling & Annotation
 - [GreenmaskIO/greenmask](https://dataset.kymatalabs.com/p/greenmaskio-greenmask/) — Synthetic Data
+- [WebBreacher/WhatsMyName](https://dataset.kymatalabs.com/p/webbreacher-whatsmyname/) — Versioning & Frameworks
 - [TorchIO-project/torchio](https://dataset.kymatalabs.com/p/torchio-project-torchio/) — Augmentation
-- [DataArcTech/DataArc-SynData-Toolkit](https://dataset.kymatalabs.com/p/dataarctech-dataarc-syndata-toolkit/) — Synthetic Data
+- [hitsz-ids/synthetic-data-generator](https://dataset.kymatalabs.com/p/hitsz-ids-synthetic-data-generator/) — Synthetic Data
 - [snorkel-team/snorkel](https://dataset.kymatalabs.com/p/snorkel-team-snorkel/) — Labeling & Annotation
+- [DataArcTech/DataArc-SynData-Toolkit](https://dataset.kymatalabs.com/p/dataarctech-dataarc-syndata-toolkit/) — Synthetic Data
 - [quiltdata/quilt](https://dataset.kymatalabs.com/p/quiltdata-quilt/) — Versioning & Frameworks
-- [Oxen-AI/Oxen](https://dataset.kymatalabs.com/p/oxen-ai-oxen/) — Versioning & Frameworks
 - [sdv-dev/CTGAN](https://dataset.kymatalabs.com/p/sdv-dev-ctgan/) — Synthetic Data
 - [InternScience/GraphGen](https://dataset.kymatalabs.com/p/internscience-graphgen/) — Synthetic Data
 - [python-adaptive/adaptive](https://dataset.kymatalabs.com/p/python-adaptive-adaptive/) — Labeling & Annotation
+- [Oxen-AI/Oxen](https://dataset.kymatalabs.com/p/oxen-ai-oxen/) — Versioning & Frameworks
 
 ## Unranked inclusion-review references
 
