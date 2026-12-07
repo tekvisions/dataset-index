@@ -343,6 +343,29 @@
         }
       ],
       "evidence_sha256": "968e247cc0a6b191d7b916220727669c38a1966e001a5812e9b27cedc374df20"
+    },
+    {
+      "slug": "yandex-research-tab-ddpm",
+      "entity": "yandex-research/tab-ddpm",
+      "canonical_url": "https://dataset.kymatalabs.com/p/yandex-research-tab-ddpm/",
+      "repository": "https://github.com/yandex-research/tab-ddpm",
+      "summary": "Publisher description of yandex-research/tab-ddpm: [ICML 2023] The official implementation of the paper \"TabDDPM: Modelling Tabular Data with Diffusion Models\". The saved 2026-12-06 catalog classified it under Synthetic Data.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Synthetic Data work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-06T18:16:43.487228+00:00",
+      "reviewed_on": "2026-12-07",
+      "last_successful_source_commit": "1eee0299a295e5487777b4b868302deb4cdf8fcd",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-07 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/yandex-research/tab-ddpm/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "99b1a451d7161264e8e32433c9b5c4da74879bcd83d1dc3f47a704d8951e652d",
+          "blob_sha": "517e9aa2f8024a8412a9028529e7fe88f6c57dec"
+        }
+      ],
+      "evidence_sha256": "99b1a451d7161264e8e32433c9b5c4da74879bcd83d1dc3f47a704d8951e652d"
     }
   ],
   "retirements": [],
