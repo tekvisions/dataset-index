@@ -2,7 +2,7 @@
 
 > The Dataset Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-10T00:22:44.004717+00:00
+Snapshot collected: 2026-12-11T02:54:38.714181+00:00
 Current catalog records: 252
 
 ## Sources and interpretation
@@ -27,8 +27,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [dolthub/dolt](https://dataset.kymatalabs.com/p/dolthub-dolt/) — Versioning & Frameworks
 - [stefan-jansen/machine-learning-for-trading](https://dataset.kymatalabs.com/p/stefan-jansen-machine-learning-for-trading/) — Synthetic Data
 - [huggingface/datasets](https://dataset.kymatalabs.com/p/huggingface-datasets/) — Collections & Hubs
-- [joke2k/faker](https://dataset.kymatalabs.com/p/joke2k-faker/) — Synthetic Data
 - [cvat-ai/cvat](https://dataset.kymatalabs.com/p/cvat-ai-cvat/) — Labeling & Annotation
+- [joke2k/faker](https://dataset.kymatalabs.com/p/joke2k-faker/) — Synthetic Data
 - [treeverse/dvc](https://dataset.kymatalabs.com/p/treeverse-dvc/) — Versioning & Frameworks
 - [simonw/datasette](https://dataset.kymatalabs.com/p/simonw-datasette/) — Versioning & Frameworks
 - [voxel51/fiftyone](https://dataset.kymatalabs.com/p/voxel51-fiftyone/) — Versioning & Frameworks
@@ -41,27 +41,27 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [lk-geimfari/mimesis](https://dataset.kymatalabs.com/p/lk-geimfari-mimesis/) — Synthetic Data
 - [torchgeo/torchgeo](https://dataset.kymatalabs.com/p/torchgeo-torchgeo/) — Versioning & Frameworks
 - [OpenCSGs/csghub](https://dataset.kymatalabs.com/p/opencsgs-csghub/) — Versioning & Frameworks
-- [RUC-NLPIR/FlashRAG](https://dataset.kymatalabs.com/p/ruc-nlpir-flashrag/) — Augmentation
-- [sdv-dev/SDV](https://dataset.kymatalabs.com/p/sdv-dev-sdv/) — Synthetic Data
 - [argilla-io/argilla](https://dataset.kymatalabs.com/p/argilla-io-argilla/) — Labeling & Annotation
 - [tensorflow/datasets](https://dataset.kymatalabs.com/p/tensorflow-datasets/) — Collections & Hubs
+- [RUC-NLPIR/FlashRAG](https://dataset.kymatalabs.com/p/ruc-nlpir-flashrag/) — Augmentation
+- [sdv-dev/SDV](https://dataset.kymatalabs.com/p/sdv-dev-sdv/) — Synthetic Data
 - [logpai/loghub](https://dataset.kymatalabs.com/p/logpai-loghub/) — Collections & Hubs
 - [liuruoze/EasyPR](https://dataset.kymatalabs.com/p/liuruoze-easypr/) — Versioning & Frameworks
-- [Belval/TextRecognitionDataGenerator](https://dataset.kymatalabs.com/p/belval-textrecognitiondatagenerator/) — Synthetic Data
 - [MMFoundation/OhMyShot](https://dataset.kymatalabs.com/p/mmfoundation-ohmyshot/) — Labeling & Annotation
 - [Juneo-Lab/decision-forge](https://dataset.kymatalabs.com/p/juneo-lab-decision-forge/) — Synthetic Data
+- [Belval/TextRecognitionDataGenerator](https://dataset.kymatalabs.com/p/belval-textrecognitiondatagenerator/) — Synthetic Data
 - [synthetichealth/synthea](https://dataset.kymatalabs.com/p/synthetichealth-synthea/) — Synthetic Data
 - [argilla-io/distilabel](https://dataset.kymatalabs.com/p/argilla-io-distilabel/) — Synthetic Data
 - [hitsz-ids/synthetic-data-generator](https://dataset.kymatalabs.com/p/hitsz-ids-synthetic-data-generator/) — Synthetic Data
 - [axoviq-ai/synthadoc](https://dataset.kymatalabs.com/p/axoviq-ai-synthadoc/) — Synthetic Data
 - [GreenmaskIO/greenmask](https://dataset.kymatalabs.com/p/greenmaskio-greenmask/) — Synthetic Data
-- [quiltdata/quilt](https://dataset.kymatalabs.com/p/quiltdata-quilt/) — Versioning & Frameworks
-- [WebBreacher/WhatsMyName](https://dataset.kymatalabs.com/p/webbreacher-whatsmyname/) — Versioning & Frameworks
 - [yatengLG/ISAT_with_segment_anything](https://dataset.kymatalabs.com/p/yatenglg-isat-with-segment-anything/) — Labeling & Annotation
-- [Renumics/spotlight](https://dataset.kymatalabs.com/p/renumics-spotlight/) — Versioning & Frameworks
+- [quiltdata/quilt](https://dataset.kymatalabs.com/p/quiltdata-quilt/) — Versioning & Frameworks
 - [python-adaptive/adaptive](https://dataset.kymatalabs.com/p/python-adaptive-adaptive/) — Labeling & Annotation
 - [Oxen-AI/Oxen](https://dataset.kymatalabs.com/p/oxen-ai-oxen/) — Versioning & Frameworks
+- [WebBreacher/WhatsMyName](https://dataset.kymatalabs.com/p/webbreacher-whatsmyname/) — Versioning & Frameworks
 - [TorchIO-project/torchio](https://dataset.kymatalabs.com/p/torchio-project-torchio/) — Augmentation
+- [Renumics/spotlight](https://dataset.kymatalabs.com/p/renumics-spotlight/) — Versioning & Frameworks
 
 ## Unranked inclusion-review references
 
