@@ -2,7 +2,7 @@
 
 > The Dataset Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-16T19:39:58.723054+00:00
+Snapshot collected: 2026-12-17T16:04:36.626352+00:00
 Current catalog records: 253
 
 ## Sources and interpretation
@@ -25,11 +25,11 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [xiaoyang111222/cn-math-taxonomy](https://dataset.kymatalabs.com/p/xiaoyang111222-cn-math-taxonomy/) — Versioning & Frameworks
 - [HumanSignal/label-studio](https://dataset.kymatalabs.com/p/humansignal-label-studio/) — Labeling & Annotation
 - [dolthub/dolt](https://dataset.kymatalabs.com/p/dolthub-dolt/) — Versioning & Frameworks
-- [stefan-jansen/machine-learning-for-trading](https://dataset.kymatalabs.com/p/stefan-jansen-machine-learning-for-trading/) — Synthetic Data
 - [huggingface/datasets](https://dataset.kymatalabs.com/p/huggingface-datasets/) — Collections & Hubs
+- [stefan-jansen/machine-learning-for-trading](https://dataset.kymatalabs.com/p/stefan-jansen-machine-learning-for-trading/) — Synthetic Data
+- [joke2k/faker](https://dataset.kymatalabs.com/p/joke2k-faker/) — Synthetic Data
 - [cvat-ai/cvat](https://dataset.kymatalabs.com/p/cvat-ai-cvat/) — Labeling & Annotation
 - [treeverse/dvc](https://dataset.kymatalabs.com/p/treeverse-dvc/) — Versioning & Frameworks
-- [joke2k/faker](https://dataset.kymatalabs.com/p/joke2k-faker/) — Synthetic Data
 - [simonw/datasette](https://dataset.kymatalabs.com/p/simonw-datasette/) — Versioning & Frameworks
 - [voxel51/fiftyone](https://dataset.kymatalabs.com/p/voxel51-fiftyone/) — Versioning & Frameworks
 - [oumi-ai/oumi](https://dataset.kymatalabs.com/p/oumi-ai-oumi/) — Synthetic Data
@@ -39,8 +39,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [NVIDIA/DALI](https://dataset.kymatalabs.com/p/nvidia-dali/) — Augmentation
 - [treeverse/lakeFS](https://dataset.kymatalabs.com/p/treeverse-lakefs/) — Versioning & Frameworks
 - [argilla-io/argilla](https://dataset.kymatalabs.com/p/argilla-io-argilla/) — Labeling & Annotation
-- [torchgeo/torchgeo](https://dataset.kymatalabs.com/p/torchgeo-torchgeo/) — Versioning & Frameworks
 - [lk-geimfari/mimesis](https://dataset.kymatalabs.com/p/lk-geimfari-mimesis/) — Synthetic Data
+- [torchgeo/torchgeo](https://dataset.kymatalabs.com/p/torchgeo-torchgeo/) — Versioning & Frameworks
 - [OpenCSGs/csghub](https://dataset.kymatalabs.com/p/opencsgs-csghub/) — Versioning & Frameworks
 - [sdv-dev/SDV](https://dataset.kymatalabs.com/p/sdv-dev-sdv/) — Synthetic Data
 - [argilla-io/distilabel](https://dataset.kymatalabs.com/p/argilla-io-distilabel/) — Synthetic Data
@@ -58,10 +58,10 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [GreenmaskIO/greenmask](https://dataset.kymatalabs.com/p/greenmaskio-greenmask/) — Synthetic Data
 - [Juneo-Lab/decision-forge](https://dataset.kymatalabs.com/p/juneo-lab-decision-forge/) — Synthetic Data
 - [quiltdata/quilt](https://dataset.kymatalabs.com/p/quiltdata-quilt/) — Versioning & Frameworks
+- [Renumics/spotlight](https://dataset.kymatalabs.com/p/renumics-spotlight/) — Versioning & Frameworks
 - [InternScience/GraphGen](https://dataset.kymatalabs.com/p/internscience-graphgen/) — Synthetic Data
 - [python-adaptive/adaptive](https://dataset.kymatalabs.com/p/python-adaptive-adaptive/) — Labeling & Annotation
 - [Oxen-AI/Oxen](https://dataset.kymatalabs.com/p/oxen-ai-oxen/) — Versioning & Frameworks
-- [yatengLG/ISAT_with_segment_anything](https://dataset.kymatalabs.com/p/yatenglg-isat-with-segment-anything/) — Labeling & Annotation
 
 ## Unranked inclusion-review references
 
