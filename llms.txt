@@ -2,7 +2,7 @@
 
 > The Dataset Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-18T15:57:23.812914+00:00
+Snapshot collected: 2026-12-19T15:11:58.250770+00:00
 Current catalog records: 253
 
 ## Sources and interpretation
@@ -42,19 +42,19 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [lk-geimfari/mimesis](https://dataset.kymatalabs.com/p/lk-geimfari-mimesis/) — Synthetic Data
 - [tensorflow/datasets](https://dataset.kymatalabs.com/p/tensorflow-datasets/) — Collections & Hubs
 - [torchgeo/torchgeo](https://dataset.kymatalabs.com/p/torchgeo-torchgeo/) — Versioning & Frameworks
-- [OpenCSGs/csghub](https://dataset.kymatalabs.com/p/opencsgs-csghub/) — Versioning & Frameworks
 - [sdv-dev/SDV](https://dataset.kymatalabs.com/p/sdv-dev-sdv/) — Synthetic Data
+- [synthetichealth/synthea](https://dataset.kymatalabs.com/p/synthetichealth-synthea/) — Synthetic Data
+- [OpenCSGs/csghub](https://dataset.kymatalabs.com/p/opencsgs-csghub/) — Versioning & Frameworks
 - [argilla-io/distilabel](https://dataset.kymatalabs.com/p/argilla-io-distilabel/) — Synthetic Data
 - [logpai/loghub](https://dataset.kymatalabs.com/p/logpai-loghub/) — Collections & Hubs
 - [RUC-NLPIR/FlashRAG](https://dataset.kymatalabs.com/p/ruc-nlpir-flashrag/) — Augmentation
-- [iver56/audiomentations](https://dataset.kymatalabs.com/p/iver56-audiomentations/) — Augmentation
-- [unrealcv/unrealcv](https://dataset.kymatalabs.com/p/unrealcv-unrealcv/) — Synthetic Data
-- [axoviq-ai/synthadoc](https://dataset.kymatalabs.com/p/axoviq-ai-synthadoc/) — Synthetic Data
 - [MMFoundation/OhMyShot](https://dataset.kymatalabs.com/p/mmfoundation-ohmyshot/) — Labeling & Annotation
+- [iver56/audiomentations](https://dataset.kymatalabs.com/p/iver56-audiomentations/) — Augmentation
+- [axoviq-ai/synthadoc](https://dataset.kymatalabs.com/p/axoviq-ai-synthadoc/) — Synthetic Data
 - [liuruoze/EasyPR](https://dataset.kymatalabs.com/p/liuruoze-easypr/) — Versioning & Frameworks
 - [Belval/TextRecognitionDataGenerator](https://dataset.kymatalabs.com/p/belval-textrecognitiondatagenerator/) — Synthetic Data
-- [synthetichealth/synthea](https://dataset.kymatalabs.com/p/synthetichealth-synthea/) — Synthetic Data
 - [hitsz-ids/synthetic-data-generator](https://dataset.kymatalabs.com/p/hitsz-ids-synthetic-data-generator/) — Synthetic Data
+- [unrealcv/unrealcv](https://dataset.kymatalabs.com/p/unrealcv-unrealcv/) — Synthetic Data
 - [GreenmaskIO/greenmask](https://dataset.kymatalabs.com/p/greenmaskio-greenmask/) — Synthetic Data
 - [Juneo-Lab/decision-forge](https://dataset.kymatalabs.com/p/juneo-lab-decision-forge/) — Synthetic Data
 - [quiltdata/quilt](https://dataset.kymatalabs.com/p/quiltdata-quilt/) — Versioning & Frameworks
