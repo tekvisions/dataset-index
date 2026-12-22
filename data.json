@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:28:40.154175+00:00",
+ "generated_at": "2026-12-22T17:15:35.471271+00:00",
  "count": 253,
  "categories": [
   {
@@ -35,12 +35,12 @@
    "url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
    "owner": "xiaoyang111222",
    "owner_avatar": "https://avatars.githubusercontent.com/u/79557224?v=4",
-   "stars": 11406,
-   "forks": 3082,
+   "stars": 11443,
+   "forks": 3095,
    "open_issues": 14,
    "language": "Python",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-21T12:21:55Z",
+   "pushed_at": "2026-12-22T11:57:39Z",
    "created_at": "2026-10-18T09:04:43Z",
    "description": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。",
    "topics": [
@@ -76,12 +76,12 @@
    "url": "https://github.com/HumanSignal/label-studio",
    "owner": "HumanSignal",
    "owner_avatar": "https://avatars.githubusercontent.com/u/48309720?v=4",
-   "stars": 28908,
-   "forks": 3833,
-   "open_issues": 1015,
+   "stars": 28910,
+   "forks": 3834,
+   "open_issues": 1014,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-21T17:48:01Z",
+   "pushed_at": "2026-12-22T12:21:23Z",
    "created_at": "2019-06-19T02:00:44Z",
    "description": "Label Studio is a multi-type data labeling and annotation tool with standardized output format",
    "topics": [
@@ -117,12 +117,12 @@
    "url": "https://github.com/dolthub/dolt",
    "owner": "dolthub",
    "owner_avatar": "https://avatars.githubusercontent.com/u/42156961?v=4",
-   "stars": 25174,
-   "forks": 947,
-   "open_issues": 678,
+   "stars": 25180,
+   "forks": 948,
+   "open_issues": 684,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-21T19:27:46Z",
+   "pushed_at": "2026-12-22T16:47:14Z",
    "created_at": "2019-07-24T17:46:25Z",
    "description": "Dolt – Git for Data",
    "topics": [
@@ -158,7 +158,7 @@
    "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
    "owner": "stefan-jansen",
    "owner_avatar": "https://avatars.githubusercontent.com/u/4275885?v=4",
-   "stars": 22635,
+   "stars": 22659,
    "forks": 5906,
    "open_issues": 0,
    "language": "Jupyter Notebook",
@@ -197,9 +197,9 @@
    "url": "https://github.com/huggingface/datasets",
    "owner": "huggingface",
    "owner_avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
-   "stars": 22270,
-   "forks": 3746,
-   "open_issues": 1873,
+   "stars": 22298,
+   "forks": 3757,
+   "open_issues": 1876,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-17T13:34:34Z",
@@ -235,9 +235,9 @@
    "url": "https://github.com/joke2k/faker",
    "owner": "joke2k",
    "owner_avatar": "https://avatars.githubusercontent.com/u/359076?v=4",
-   "stars": 19555,
-   "forks": 2194,
-   "open_issues": 87,
+   "stars": 19559,
+   "forks": 2196,
+   "open_issues": 86,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-12-17T18:08:12Z",
@@ -265,12 +265,12 @@
    "url": "https://github.com/cvat-ai/cvat",
    "owner": "cvat-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/105363648?v=4",
-   "stars": 17336,
-   "forks": 4105,
-   "open_issues": 612,
+   "stars": 17346,
+   "forks": 4106,
+   "open_issues": 615,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-21T18:43:00Z",
+   "pushed_at": "2026-12-22T17:08:04Z",
    "created_at": "2018-06-29T14:02:45Z",
    "description": "CVAT is a leading data annotation platform for image, video, audio, and 3D datasets. It offers open-source, cloud, and enterprise products, as well as labeling services, with AI-assisted labeling, quality assurance, team collaboration, analytics, and developer APIs.",
    "topics": [
@@ -306,9 +306,9 @@
    "url": "https://github.com/treeverse/dvc",
    "owner": "treeverse",
    "owner_avatar": "https://avatars.githubusercontent.com/u/58909255?v=4",
-   "stars": 16061,
-   "forks": 1364,
-   "open_issues": 256,
+   "stars": 16066,
+   "forks": 1366,
+   "open_issues": 258,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-21T19:22:39Z",
@@ -334,12 +334,12 @@
    "url": "https://github.com/simonw/datasette",
    "owner": "simonw",
    "owner_avatar": "https://avatars.githubusercontent.com/u/9599?v=4",
-   "stars": 11842,
+   "stars": 11847,
    "forks": 1043,
    "open_issues": 694,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-18T16:07:56Z",
+   "pushed_at": "2026-12-22T05:57:02Z",
    "created_at": "2017-10-23T00:39:03Z",
    "description": "An open source multi-tool for exploring and publishing data",
    "topics": [
@@ -366,12 +366,12 @@
    "url": "https://github.com/voxel51/fiftyone",
    "owner": "voxel51",
    "owner_avatar": "https://avatars.githubusercontent.com/u/25984855?v=4",
-   "stars": 11424,
+   "stars": 11429,
    "forks": 865,
-   "open_issues": 724,
+   "open_issues": 726,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-21T14:15:16Z",
+   "pushed_at": "2026-12-22T14:14:25Z",
    "created_at": "2020-04-22T13:43:28Z",
    "description": "Refine high-quality datasets and visual AI models",
    "topics": [
@@ -404,12 +404,12 @@
    "url": "https://github.com/doccano/doccano",
    "owner": "doccano",
    "owner_avatar": "https://avatars.githubusercontent.com/u/58067660?v=4",
-   "stars": 10832,
-   "forks": 1816,
-   "open_issues": 391,
+   "stars": 10835,
+   "forks": 1817,
+   "open_issues": 389,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-21T18:44:50Z",
+   "pushed_at": "2026-12-22T14:44:42Z",
    "created_at": "2018-05-09T06:10:05Z",
    "description": "Open source annotation tool for machine learning practitioners.",
    "topics": [
@@ -438,11 +438,11 @@
    "owner": "oumi-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/167452922?v=4",
    "stars": 9450,
-   "forks": 806,
-   "open_issues": 34,
+   "forks": 809,
+   "open_issues": 32,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-19T00:41:58Z",
+   "pushed_at": "2026-12-22T17:06:51Z",
    "created_at": "2024-05-07T17:45:15Z",
    "description": "Easily fine-tune (SFT/RL), evaluate, and deploy Qwen, Gemma, or any open agentic LLM/VLM!",
    "topics": [
@@ -478,12 +478,12 @@
    "url": "https://github.com/datajuicer/data-juicer",
    "owner": "datajuicer",
    "owner_avatar": "https://avatars.githubusercontent.com/u/223222708?v=4",
-   "stars": 7350,
-   "forks": 495,
-   "open_issues": 127,
+   "stars": 7349,
+   "forks": 496,
+   "open_issues": 146,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-21T13:47:59Z",
+   "pushed_at": "2026-12-22T08:40:16Z",
    "created_at": "2023-08-01T09:16:41Z",
    "description": "Data processing for and with foundation models!  🍎 🍋 🌽 ➡️ ➡️🍸 🍹 🍷",
    "topics": [
@@ -514,7 +514,7 @@
    "owner": "NVIDIA",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
    "stars": 5814,
-   "forks": 697,
+   "forks": 695,
    "open_issues": 226,
    "language": "C++",
    "license": "Apache-2.0",
@@ -543,15 +543,53 @@
    "rank": 14
   },
   {
+   "name": "argilla",
+   "full_name": "argilla-io/argilla",
+   "slug": "argilla-io-argilla",
+   "url": "https://github.com/argilla-io/argilla",
+   "owner": "argilla-io",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/18415507?v=4",
+   "stars": 5247,
+   "forks": 522,
+   "open_issues": 38,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-21T23:38:24Z",
+   "created_at": "2021-04-28T14:37:42Z",
+   "description": "Argilla is a collaboration tool for AI engineers and domain experts to build high-quality datasets",
+   "topics": [
+    "active-learning",
+    "ai",
+    "annotation-tool",
+    "developer-tools",
+    "gpt-4",
+    "human-in-the-loop",
+    "langchain",
+    "llm",
+    "machine-learning",
+    "mlops",
+    "natural-language-processing",
+    "nlp",
+    "rlhf",
+    "text-annotation",
+    "text-labeling",
+    "weak-supervision",
+    "weakly-supervised-learning"
+   ],
+   "category": "Labeling & Annotation",
+   "momentum": 78,
+   "rank": 15
+  },
+  {
    "name": "fl_chart",
    "full_name": "imaNNeo/fl_chart",
    "slug": "imanneo-fl-chart",
    "url": "https://github.com/imaNNeo/fl_chart",
    "owner": "imaNNeo",
    "owner_avatar": "https://avatars.githubusercontent.com/u/7009300?v=4",
-   "stars": 7599,
-   "forks": 1977,
-   "open_issues": 294,
+   "stars": 7600,
+   "forks": 1976,
+   "open_issues": 295,
    "language": "Dart",
    "license": "MIT",
    "pushed_at": "2026-12-06T22:37:59Z",
@@ -579,7 +617,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 77,
-   "rank": 15
+   "rank": 16
   },
   {
    "name": "lakeFS",
@@ -589,8 +627,8 @@
    "owner": "treeverse",
    "owner_avatar": "https://avatars.githubusercontent.com/u/58909255?v=4",
    "stars": 5626,
-   "forks": 502,
-   "open_issues": 460,
+   "forks": 503,
+   "open_issues": 461,
    "language": "Go",
    "license": "NOASSERTION",
    "pushed_at": "2026-12-16T14:03:42Z",
@@ -619,44 +657,6 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 77,
-   "rank": 16
-  },
-  {
-   "name": "argilla",
-   "full_name": "argilla-io/argilla",
-   "slug": "argilla-io-argilla",
-   "url": "https://github.com/argilla-io/argilla",
-   "owner": "argilla-io",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/18415507?v=4",
-   "stars": 5243,
-   "forks": 523,
-   "open_issues": 38,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-14T23:10:31Z",
-   "created_at": "2021-04-28T14:37:42Z",
-   "description": "Argilla is a collaboration tool for AI engineers and domain experts to build high-quality datasets",
-   "topics": [
-    "active-learning",
-    "ai",
-    "annotation-tool",
-    "developer-tools",
-    "gpt-4",
-    "human-in-the-loop",
-    "langchain",
-    "llm",
-    "machine-learning",
-    "mlops",
-    "natural-language-processing",
-    "nlp",
-    "rlhf",
-    "text-annotation",
-    "text-labeling",
-    "weak-supervision",
-    "weakly-supervised-learning"
-   ],
-   "category": "Labeling & Annotation",
-   "momentum": 77,
    "rank": 17
   },
   {
@@ -666,9 +666,9 @@
    "url": "https://github.com/lk-geimfari/mimesis",
    "owner": "lk-geimfari",
    "owner_avatar": "https://avatars.githubusercontent.com/u/15812620?v=4",
-   "stars": 4877,
-   "forks": 380,
-   "open_issues": 8,
+   "stars": 4878,
+   "forks": 382,
+   "open_issues": 11,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-12-18T10:43:35Z",
@@ -701,6 +701,38 @@
    "rank": 18
   },
   {
+   "name": "torchgeo",
+   "full_name": "torchgeo/torchgeo",
+   "slug": "torchgeo-torchgeo",
+   "url": "https://github.com/torchgeo/torchgeo",
+   "owner": "torchgeo",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/220939474?v=4",
+   "stars": 4279,
+   "forks": 620,
+   "open_issues": 213,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-21T23:07:06Z",
+   "created_at": "2021-05-21T05:58:56Z",
+   "description": "TorchGeo: datasets, samplers, transforms, and pre-trained models for geospatial data",
+   "topics": [
+    "computer-vision",
+    "datasets",
+    "deep-learning",
+    "earth-observation",
+    "geospatial",
+    "models",
+    "pytorch",
+    "remote-sensing",
+    "satellite-imagery",
+    "torchvision",
+    "transforms"
+   ],
+   "category": "Versioning & Frameworks",
+   "momentum": 77,
+   "rank": 19
+  },
+  {
    "name": "datasets",
    "full_name": "tensorflow/datasets",
    "slug": "tensorflow-datasets",
@@ -725,39 +757,7 @@
     "tensorflow"
    ],
    "category": "Collections & Hubs",
-   "momentum": 77,
-   "rank": 19
-  },
-  {
-   "name": "torchgeo",
-   "full_name": "torchgeo/torchgeo",
-   "slug": "torchgeo-torchgeo",
-   "url": "https://github.com/torchgeo/torchgeo",
-   "owner": "torchgeo",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/220939474?v=4",
-   "stars": 4279,
-   "forks": 620,
-   "open_issues": 212,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-12-21T14:08:47Z",
-   "created_at": "2021-05-21T05:58:56Z",
-   "description": "TorchGeo: datasets, samplers, transforms, and pre-trained models for geospatial data",
-   "topics": [
-    "computer-vision",
-    "datasets",
-    "deep-learning",
-    "earth-observation",
-    "geospatial",
-    "models",
-    "pytorch",
-    "remote-sensing",
-    "satellite-imagery",
-    "torchvision",
-    "transforms"
-   ],
-   "category": "Versioning & Frameworks",
-   "momentum": 77,
+   "momentum": 76,
    "rank": 20
   },
   {
@@ -797,14 +797,44 @@
    "rank": 21
   },
   {
+   "name": "distilabel",
+   "full_name": "argilla-io/distilabel",
+   "slug": "argilla-io-distilabel",
+   "url": "https://github.com/argilla-io/distilabel",
+   "owner": "argilla-io",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/18415507?v=4",
+   "stars": 3491,
+   "forks": 275,
+   "open_issues": 134,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-21T23:38:31Z",
+   "created_at": "2023-10-16T14:12:33Z",
+   "description": "Distilabel is a framework for synthetic data and AI feedback for engineers who need fast, reliable and scalable pipelines based on verified research papers.",
+   "topics": [
+    "ai",
+    "huggingface",
+    "llms",
+    "openai",
+    "python",
+    "rlaif",
+    "rlhf",
+    "synthetic-data",
+    "synthetic-dataset-generation"
+   ],
+   "category": "Synthetic Data",
+   "momentum": 76,
+   "rank": 22
+  },
+  {
    "name": "synthea",
    "full_name": "synthetichealth/synthea",
    "slug": "synthetichealth-synthea",
    "url": "https://github.com/synthetichealth/synthea",
    "owner": "synthetichealth",
    "owner_avatar": "https://avatars.githubusercontent.com/u/19552017?v=4",
-   "stars": 3531,
-   "forks": 993,
+   "stars": 3533,
+   "forks": 994,
    "open_issues": 300,
    "language": "Java",
    "license": "Apache-2.0",
@@ -821,7 +851,7 @@
    ],
    "category": "Synthetic Data",
    "momentum": 75,
-   "rank": 22
+   "rank": 23
   },
   {
    "name": "loghub",
@@ -831,7 +861,7 @@
    "owner": "logpai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/23229062?v=4",
    "stars": 2949,
-   "forks": 807,
+   "forks": 808,
    "open_issues": 2,
    "language": "",
    "license": "NOASSERTION",
@@ -849,7 +879,7 @@
    ],
    "category": "Collections & Hubs",
    "momentum": 75,
-   "rank": 23
+   "rank": 24
   },
   {
    "name": "csghub",
@@ -886,37 +916,37 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 74,
-   "rank": 24
+   "rank": 25
   },
   {
-   "name": "distilabel",
-   "full_name": "argilla-io/distilabel",
-   "slug": "argilla-io-distilabel",
-   "url": "https://github.com/argilla-io/distilabel",
-   "owner": "argilla-io",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/18415507?v=4",
-   "stars": 3491,
-   "forks": 275,
-   "open_issues": 134,
+   "name": "torchio",
+   "full_name": "TorchIO-project/torchio",
+   "slug": "torchio-project-torchio",
+   "url": "https://github.com/TorchIO-project/torchio",
+   "owner": "TorchIO-project",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/75942974?v=4",
+   "stars": 2462,
+   "forks": 308,
+   "open_issues": 92,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-14T23:09:52Z",
-   "created_at": "2023-10-16T14:12:33Z",
-   "description": "Distilabel is a framework for synthetic data and AI feedback for engineers who need fast, reliable and scalable pipelines based on verified research papers.",
+   "pushed_at": "2026-12-21T23:06:47Z",
+   "created_at": "2019-11-26T09:10:09Z",
+   "description": "Medical imaging processing for AI applications.",
    "topics": [
-    "ai",
-    "huggingface",
-    "llms",
-    "openai",
+    "augmentation",
+    "data-augmentation",
+    "deep-learning",
+    "machine-learning",
+    "medical-image-analysis",
+    "medical-image-computing",
+    "medical-image-processing",
     "python",
-    "rlaif",
-    "rlhf",
-    "synthetic-data",
-    "synthetic-dataset-generation"
+    "pytorch"
    ],
-   "category": "Synthetic Data",
+   "category": "Augmentation",
    "momentum": 74,
-   "rank": 25
+   "rank": 26
   },
   {
    "name": "synthetic-data-generator",
@@ -947,7 +977,7 @@
    ],
    "category": "Synthetic Data",
    "momentum": 74,
-   "rank": 26
+   "rank": 27
   },
   {
    "name": "OhMyShot",
@@ -956,9 +986,9 @@
    "url": "https://github.com/MMFoundation/OhMyShot",
    "owner": "MMFoundation",
    "owner_avatar": "https://avatars.githubusercontent.com/u/334147233?v=4",
-   "stars": 969,
-   "forks": 93,
-   "open_issues": 2,
+   "stars": 989,
+   "forks": 96,
+   "open_issues": 7,
    "language": "Swift",
    "license": "GPL-3.0",
    "pushed_at": "2026-12-20T16:55:50Z",
@@ -979,7 +1009,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 74,
-   "rank": 27
+   "rank": 28
   },
   {
    "name": "FlashRAG",
@@ -990,7 +1020,7 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/139615285?v=4",
    "stars": 3632,
    "forks": 338,
-   "open_issues": 45,
+   "open_issues": 46,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-12-08T07:49:41Z",
@@ -1004,7 +1034,7 @@
    ],
    "category": "Augmentation",
    "momentum": 73,
-   "rank": 28
+   "rank": 29
   },
   {
    "name": "ISAT_with_segment_anything",
@@ -1036,7 +1066,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 73,
-   "rank": 29
+   "rank": 30
   },
   {
    "name": "synthadoc",
@@ -1045,12 +1075,12 @@
    "url": "https://github.com/axoviq-ai/synthadoc",
    "owner": "axoviq-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/275206488?v=4",
-   "stars": 1993,
-   "forks": 187,
+   "stars": 2022,
+   "forks": 186,
    "open_issues": 4,
    "language": "Python",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-21T18:31:16Z",
+   "pushed_at": "2026-12-22T15:19:54Z",
    "created_at": "2026-04-11T03:50:12Z",
    "description": "Synthadoc: An open-source LLM knowledge compilation engine that turns raw documents into structured, local-first wikis. A transparent, human-readable alternative to traditional RAG, which can be self-managed and self-improved without the use of any tools.",
    "topics": [
@@ -1072,7 +1102,7 @@
    ],
    "category": "Synthetic Data",
    "momentum": 73,
-   "rank": 30
+   "rank": 31
   },
   {
    "name": "EasyPR",
@@ -1081,7 +1111,7 @@
    "url": "https://github.com/liuruoze/EasyPR",
    "owner": "liuruoze",
    "owner_avatar": "https://avatars.githubusercontent.com/u/8255297?v=4",
-   "stars": 6434,
+   "stars": 6435,
    "forks": 2457,
    "open_issues": 89,
    "language": "C++",
@@ -1105,35 +1135,6 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 72,
-   "rank": 31
-  },
-  {
-   "name": "TextRecognitionDataGenerator",
-   "full_name": "Belval/TextRecognitionDataGenerator",
-   "slug": "belval-textrecognitiondatagenerator",
-   "url": "https://github.com/Belval/TextRecognitionDataGenerator",
-   "owner": "Belval",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/5399488?v=4",
-   "stars": 3701,
-   "forks": 1009,
-   "open_issues": 156,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-11-26T21:15:26Z",
-   "created_at": "2017-07-01T20:11:40Z",
-   "description": "A synthetic data generator for text recognition",
-   "topics": [
-    "data",
-    "dataset",
-    "fake",
-    "ocr",
-    "synthetic",
-    "text",
-    "text-recognition",
-    "training-set-generator"
-   ],
-   "category": "Synthetic Data",
-   "momentum": 72,
    "rank": 32
   },
   {
@@ -1143,8 +1144,8 @@
    "url": "https://github.com/iver56/audiomentations",
    "owner": "iver56",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1470603?v=4",
-   "stars": 2335,
-   "forks": 233,
+   "stars": 2336,
+   "forks": 235,
    "open_issues": 66,
    "language": "Python",
    "license": "MIT",
@@ -1177,7 +1178,7 @@
    "owner": "unrealcv",
    "owner_avatar": "https://avatars.githubusercontent.com/u/20001348?v=4",
    "stars": 2236,
-   "forks": 467,
+   "forks": 466,
    "open_issues": 119,
    "language": "Python",
    "license": "MIT",
@@ -1199,34 +1200,70 @@
    "rank": 34
   },
   {
-   "name": "decision-forge",
-   "full_name": "Juneo-Lab/decision-forge",
-   "slug": "juneo-lab-decision-forge",
-   "url": "https://github.com/Juneo-Lab/decision-forge",
-   "owner": "Juneo-Lab",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/310235046?v=4",
-   "stars": 808,
-   "forks": 38,
-   "open_issues": 34,
+   "name": "diffgram",
+   "full_name": "diffgram/diffgram",
+   "slug": "diffgram-diffgram",
+   "url": "https://github.com/diffgram/diffgram",
+   "owner": "diffgram",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/41310671?v=4",
+   "stars": 1910,
+   "forks": 132,
+   "open_issues": 488,
    "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-01T23:05:11Z",
-   "created_at": "2026-10-30T17:35:48Z",
-   "description": "Compile organizational policy into verifiable decision training data.",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-12-22T16:32:07Z",
+   "created_at": "2018-09-06T21:04:23Z",
+   "description": "The AI Datastore for Schemas, BLOBs, and Predictions. Use with your apps or integrate built-in Human Supervision, Data Workflow, and UI Catalog to get the most value out of your AI Data.",
    "topics": [
-    "ai-agents",
-    "data-provenance",
-    "decision-data",
-    "fine-tuning",
-    "llm",
-    "policy-as-code",
-    "python",
-    "synthetic-data",
-    "training-data"
+    "annotation",
+    "annotation-tool",
+    "annotations",
+    "data",
+    "data-analytics",
+    "data-annotation",
+    "data-science",
+    "datasets",
+    "datastore",
+    "deep-learning",
+    "image-annotation",
+    "kubernetes",
+    "labeling",
+    "machine-learning",
+    "training-data",
+    "video-annotation"
    ],
-   "category": "Synthetic Data",
+   "category": "Labeling & Annotation",
    "momentum": 72,
    "rank": 35
+  },
+  {
+   "name": "TextRecognitionDataGenerator",
+   "full_name": "Belval/TextRecognitionDataGenerator",
+   "slug": "belval-textrecognitiondatagenerator",
+   "url": "https://github.com/Belval/TextRecognitionDataGenerator",
+   "owner": "Belval",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/5399488?v=4",
+   "stars": 3701,
+   "forks": 1009,
+   "open_issues": 156,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-11-26T21:15:26Z",
+   "created_at": "2017-07-01T20:11:40Z",
+   "description": "A synthetic data generator for text recognition",
+   "topics": [
+    "data",
+    "dataset",
+    "fake",
+    "ocr",
+    "synthetic",
+    "text",
+    "text-recognition",
+    "training-set-generator"
+   ],
+   "category": "Synthetic Data",
+   "momentum": 71,
+   "rank": 36
   },
   {
    "name": "greenmask",
@@ -1237,7 +1274,7 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/142438751?v=4",
    "stars": 1824,
    "forks": 91,
-   "open_issues": 66,
+   "open_issues": 67,
    "language": "Go",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-16T16:28:30Z",
@@ -1266,7 +1303,7 @@
    ],
    "category": "Synthetic Data",
    "momentum": 71,
-   "rank": 36
+   "rank": 37
   },
   {
    "name": "CTGAN",
@@ -1292,7 +1329,7 @@
    ],
    "category": "Synthetic Data",
    "momentum": 71,
-   "rank": 37
+   "rank": 38
   },
   {
    "name": "quilt",
@@ -1303,10 +1340,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/17112125?v=4",
    "stars": 1375,
    "forks": 90,
-   "open_issues": 83,
+   "open_issues": 85,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-21T19:25:48Z",
+   "pushed_at": "2026-12-21T23:10:31Z",
    "created_at": "2017-02-10T02:46:03Z",
    "description": "Quilt is a Scientific Data Management Platform on AWS that helps teams and AI find, trust, and reuse data through deeply versioned, context-rich data packages.",
    "topics": [
@@ -1320,7 +1357,37 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 71,
-   "rank": 38
+   "rank": 39
+  },
+  {
+   "name": "decision-forge",
+   "full_name": "Juneo-Lab/decision-forge",
+   "slug": "juneo-lab-decision-forge",
+   "url": "https://github.com/Juneo-Lab/decision-forge",
+   "owner": "Juneo-Lab",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/310235046?v=4",
+   "stars": 808,
+   "forks": 38,
+   "open_issues": 34,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-01T23:05:11Z",
+   "created_at": "2026-10-30T17:35:48Z",
+   "description": "Compile organizational policy into verifiable decision training data.",
+   "topics": [
+    "ai-agents",
+    "data-provenance",
+    "decision-data",
+    "fine-tuning",
+    "llm",
+    "policy-as-code",
+    "python",
+    "synthetic-data",
+    "training-data"
+   ],
+   "category": "Synthetic Data",
+   "momentum": 71,
+   "rank": 40
   },
   {
    "name": "spotlight",
@@ -1329,12 +1396,12 @@
    "url": "https://github.com/Renumics/spotlight",
    "owner": "Renumics",
    "owner_avatar": "https://avatars.githubusercontent.com/u/24699559?v=4",
-   "stars": 1293,
+   "stars": 1292,
    "forks": 93,
-   "open_issues": 13,
+   "open_issues": 12,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-21T19:21:20Z",
+   "pushed_at": "2026-12-22T16:22:34Z",
    "created_at": "2023-01-29T14:54:14Z",
    "description": "Interactively explore unstructured datasets from your dataframe.",
    "topics": [
@@ -1354,7 +1421,37 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 70,
-   "rank": 39
+   "rank": 41
+  },
+  {
+   "name": "adaptive",
+   "full_name": "python-adaptive/adaptive",
+   "slug": "python-adaptive-adaptive",
+   "url": "https://github.com/python-adaptive/adaptive",
+   "owner": "python-adaptive",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/34386143?v=4",
+   "stars": 1233,
+   "forks": 68,
+   "open_issues": 97,
+   "language": "Python",
+   "license": "BSD-3-Clause",
+   "pushed_at": "2026-12-21T23:29:36Z",
+   "created_at": "2017-12-10T01:47:05Z",
+   "description": ":chart_with_upwards_trend: Adaptive: parallel active learning of mathematical functions",
+   "topics": [
+    "active-learning",
+    "adaptive",
+    "adaptive-learning",
+    "adaptive-sampling",
+    "live-plots",
+    "machine-learning",
+    "parallel",
+    "parallel-computing",
+    "python"
+   ],
+   "category": "Labeling & Annotation",
+   "momentum": 70,
+   "rank": 42
   },
   {
    "name": "Oxen",
@@ -1384,7 +1481,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 70,
-   "rank": 40
+   "rank": 43
   },
   {
    "name": "GraphGen",
@@ -1421,37 +1518,7 @@
    ],
    "category": "Synthetic Data",
    "momentum": 69,
-   "rank": 41
-  },
-  {
-   "name": "adaptive",
-   "full_name": "python-adaptive/adaptive",
-   "slug": "python-adaptive-adaptive",
-   "url": "https://github.com/python-adaptive/adaptive",
-   "owner": "python-adaptive",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/34386143?v=4",
-   "stars": 1233,
-   "forks": 68,
-   "open_issues": 97,
-   "language": "Python",
-   "license": "BSD-3-Clause",
-   "pushed_at": "2026-12-14T23:02:23Z",
-   "created_at": "2017-12-10T01:47:05Z",
-   "description": ":chart_with_upwards_trend: Adaptive: parallel active learning of mathematical functions",
-   "topics": [
-    "active-learning",
-    "adaptive",
-    "adaptive-learning",
-    "adaptive-sampling",
-    "live-plots",
-    "machine-learning",
-    "parallel",
-    "parallel-computing",
-    "python"
-   ],
-   "category": "Labeling & Annotation",
-   "momentum": 69,
-   "rank": 42
+   "rank": 44
   },
   {
    "name": "asreview",
@@ -1460,7 +1527,7 @@
    "url": "https://github.com/asreview/asreview",
    "owner": "asreview",
    "owner_avatar": "https://avatars.githubusercontent.com/u/35927605?v=4",
-   "stars": 1104,
+   "stars": 1105,
    "forks": 201,
    "open_issues": 108,
    "language": "Python",
@@ -1485,37 +1552,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 69,
-   "rank": 43
-  },
-  {
-   "name": "WhatsMyName",
-   "full_name": "WebBreacher/WhatsMyName",
-   "slug": "webbreacher-whatsmyname",
-   "url": "https://github.com/WebBreacher/WhatsMyName",
-   "owner": "WebBreacher",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/2359093?v=4",
-   "stars": 3094,
-   "forks": 515,
-   "open_issues": 0,
-   "language": "",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-11-09T15:08:49Z",
-   "created_at": "2015-10-02T21:12:55Z",
-   "description": "Archived Nov 2026. Final dataset of 691 websites for finding accounts by username. No longer maintained.",
-   "topics": [
-    "cybersecurity",
-    "dataset",
-    "json",
-    "osint",
-    "osint-tool",
-    "recon",
-    "user-enumeration",
-    "username",
-    "users"
-   ],
-   "category": "Versioning & Frameworks",
-   "momentum": 68,
-   "rank": 44
+   "rank": 45
   },
   {
    "name": "DrawPen",
@@ -1524,9 +1561,9 @@
    "url": "https://github.com/DmytroVasin/DrawPen",
    "owner": "DmytroVasin",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1914001?v=4",
-   "stars": 1122,
+   "stars": 1121,
    "forks": 95,
-   "open_issues": 22,
+   "open_issues": 23,
    "language": "JavaScript",
    "license": "MIT",
    "pushed_at": "2026-12-11T19:44:47Z",
@@ -1543,7 +1580,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 68,
-   "rank": 45
+   "rank": 46
   },
   {
    "name": "MONAILabel",
@@ -1553,7 +1590,7 @@
    "owner": "Project-MONAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/56449156?v=4",
    "stars": 926,
-   "forks": 283,
+   "forks": 284,
    "open_issues": 166,
    "language": "Python",
    "license": "Apache-2.0",
@@ -1573,7 +1610,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 68,
-   "rank": 46
+   "rank": 47
   },
   {
    "name": "dokieli",
@@ -1583,11 +1620,11 @@
    "owner": "dokieli",
    "owner_avatar": "https://avatars.githubusercontent.com/u/162708779?v=4",
    "stars": 900,
-   "forks": 102,
-   "open_issues": 236,
+   "forks": 103,
+   "open_issues": 237,
    "language": "JavaScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-21T14:41:58Z",
+   "pushed_at": "2026-12-21T22:11:52Z",
    "created_at": "2013-04-27T21:25:05Z",
    "description": ":bulb: dokieli is a clientside editor for decentralised article publishing, annotations and social interactions",
    "topics": [
@@ -1613,7 +1650,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 68,
-   "rank": 47
+   "rank": 48
   },
   {
    "name": "annotorious",
@@ -1622,12 +1659,12 @@
    "url": "https://github.com/annotorious/annotorious",
    "owner": "annotorious",
    "owner_avatar": "https://avatars.githubusercontent.com/u/2588644?v=4",
-   "stars": 884,
+   "stars": 885,
    "forks": 136,
    "open_issues": 9,
    "language": "TypeScript",
    "license": "BSD-3-Clause",
-   "pushed_at": "2026-12-21T11:42:32Z",
+   "pushed_at": "2026-12-22T15:39:49Z",
    "created_at": "2020-03-29T15:03:16Z",
    "description": "Add image annotation functionality to any web page with a few lines of JavaScript.",
    "topics": [
@@ -1643,37 +1680,37 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 68,
-   "rank": 48
+   "rank": 49
   },
   {
-   "name": "torchio",
-   "full_name": "TorchIO-project/torchio",
-   "slug": "torchio-project-torchio",
-   "url": "https://github.com/TorchIO-project/torchio",
-   "owner": "TorchIO-project",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/75942974?v=4",
-   "stars": 2461,
-   "forks": 308,
-   "open_issues": 89,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-13T20:14:41Z",
-   "created_at": "2019-11-26T09:10:09Z",
-   "description": "Medical imaging processing for AI applications.",
+   "name": "WhatsMyName",
+   "full_name": "WebBreacher/WhatsMyName",
+   "slug": "webbreacher-whatsmyname",
+   "url": "https://github.com/WebBreacher/WhatsMyName",
+   "owner": "WebBreacher",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/2359093?v=4",
+   "stars": 3096,
+   "forks": 516,
+   "open_issues": 0,
+   "language": "",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-11-09T15:08:49Z",
+   "created_at": "2015-10-02T21:12:55Z",
+   "description": "Archived Nov 2026. Final dataset of 691 websites for finding accounts by username. No longer maintained.",
    "topics": [
-    "augmentation",
-    "data-augmentation",
-    "deep-learning",
-    "machine-learning",
-    "medical-image-analysis",
-    "medical-image-computing",
-    "medical-image-processing",
-    "python",
-    "pytorch"
+    "cybersecurity",
+    "dataset",
+    "json",
+    "osint",
+    "osint-tool",
+    "recon",
+    "user-enumeration",
+    "username",
+    "users"
    ],
-   "category": "Augmentation",
+   "category": "Versioning & Frameworks",
    "momentum": 67,
-   "rank": 49
+   "rank": 50
   },
   {
    "name": "baal",
@@ -1701,7 +1738,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 67,
-   "rank": 50
+   "rank": 51
   },
   {
    "name": "deepfabric",
@@ -1712,7 +1749,7 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/289819636?v=4",
    "stars": 904,
    "forks": 85,
-   "open_issues": 28,
+   "open_issues": 29,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-13T16:13:45Z",
@@ -1739,7 +1776,7 @@
    ],
    "category": "Synthetic Data",
    "momentum": 67,
-   "rank": 51
+   "rank": 52
   },
   {
    "name": "Label-fast",
@@ -1748,8 +1785,8 @@
    "url": "https://github.com/HuangZC0419/Label-fast",
    "owner": "HuangZC0419",
    "owner_avatar": "https://avatars.githubusercontent.com/u/251408326?v=4",
-   "stars": 793,
-   "forks": 7,
+   "stars": 795,
+   "forks": 8,
    "open_issues": 0,
    "language": "Python",
    "license": "MIT",
@@ -1780,7 +1817,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 67,
-   "rank": 52
+   "rank": 53
   },
   {
    "name": "inception",
@@ -1794,7 +1831,7 @@
    "open_issues": 241,
    "language": "Java",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-20T16:33:16Z",
+   "pushed_at": "2026-12-22T16:44:09Z",
    "created_at": "2018-03-27T15:04:00Z",
    "description": "Eclipse INCEpTION provides a semantic annotation platform offering intelligent annotation assistance and knowledge management.",
    "topics": [
@@ -1811,7 +1848,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 67,
-   "rank": 53
+   "rank": 54
   },
   {
    "name": "datumaro",
@@ -1820,7 +1857,7 @@
    "url": "https://github.com/open-edge-platform/datumaro",
    "owner": "open-edge-platform",
    "owner_avatar": "https://avatars.githubusercontent.com/u/198827667?v=4",
-   "stars": 705,
+   "stars": 706,
    "forks": 175,
    "open_issues": 57,
    "language": "Python",
@@ -1843,7 +1880,41 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 67,
-   "rank": 54
+   "rank": 55
+  },
+  {
+   "name": "small-text",
+   "full_name": "webis-de/small-text",
+   "slug": "webis-de-small-text",
+   "url": "https://github.com/webis-de/small-text",
+   "owner": "webis-de",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/6121666?v=4",
+   "stars": 648,
+   "forks": 81,
+   "open_issues": 18,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-22T05:43:50Z",
+   "created_at": "2021-05-24T08:06:41Z",
+   "description": "Active Learning for Text Classification in Python",
+   "topics": [
+    "active-learning",
+    "deep-learning",
+    "language-models",
+    "llms",
+    "looking-for-contributors",
+    "machine-learning",
+    "natural-language-processing",
+    "nlp",
+    "python",
+    "pytorch",
+    "small-language-models",
+    "text-classification",
+    "transformers"
+   ],
+   "category": "Labeling & Annotation",
+   "momentum": 67,
+   "rank": 56
   },
   {
    "name": "snorkel",
@@ -1874,7 +1945,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 66,
-   "rank": 55
+   "rank": 57
   },
   {
    "name": "DataArc-SynData-Toolkit",
@@ -1894,7 +1965,7 @@
    "topics": [],
    "category": "Synthetic Data",
    "momentum": 66,
-   "rank": 56
+   "rank": 58
   },
   {
    "name": "mamma",
@@ -1930,7 +2001,7 @@
    ],
    "category": "Synthetic Data",
    "momentum": 66,
-   "rank": 57
+   "rank": 59
   },
   {
    "name": "AlbumentationsX",
@@ -1941,10 +2012,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/57894582?v=4",
    "stars": 613,
    "forks": 48,
-   "open_issues": 210,
+   "open_issues": 211,
    "language": "Python",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-21T04:36:30Z",
+   "pushed_at": "2026-12-22T04:54:40Z",
    "created_at": "2025-06-19T21:50:16Z",
    "description": "Image augmentation for computer vision. AGPL-3.0-only or commercial licensing.",
    "topics": [
@@ -1971,7 +2042,7 @@
    ],
    "category": "Augmentation",
    "momentum": 66,
-   "rank": 58
+   "rank": 60
   },
   {
    "name": "baybe",
@@ -1998,7 +2069,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 66,
-   "rank": 59
+   "rank": 61
   },
   {
    "name": "edsl",
@@ -2009,10 +2080,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/101932709?v=4",
    "stars": 526,
    "forks": 100,
-   "open_issues": 71,
+   "open_issues": 74,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-21T19:12:29Z",
+   "pushed_at": "2026-12-22T16:23:54Z",
    "created_at": "2024-01-02T22:18:47Z",
    "description": "Design, conduct and analyze results of AI-powered surveys and experiments. Simulate social science and market research with large numbers of AI agents and LLMs.",
    "topics": [
@@ -2037,7 +2108,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 66,
-   "rank": 60
+   "rank": 62
   },
   {
    "name": "mostlyai",
@@ -2061,7 +2132,7 @@
    ],
    "category": "Synthetic Data",
    "momentum": 65,
-   "rank": 61
+   "rank": 63
   },
   {
    "name": "semi-auto-image-annotation-tool",
@@ -2092,7 +2163,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 65,
-   "rank": 62
+   "rank": 64
   },
   {
    "name": "potato",
@@ -2106,7 +2177,7 @@
    "open_issues": 5,
    "language": "Python",
    "license": "GPL-3.0",
-   "pushed_at": "2026-12-21T03:52:37Z",
+   "pushed_at": "2026-12-22T14:47:51Z",
    "created_at": "2020-04-23T16:49:28Z",
    "description": "potato: the portable annotation tool",
    "topics": [
@@ -2125,7 +2196,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 65,
-   "rank": 63
+   "rank": 65
   },
   {
    "name": "truvari",
@@ -2136,10 +2207,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/2422579?v=4",
    "stars": 437,
    "forks": 65,
-   "open_issues": 1,
+   "open_issues": 2,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-21T19:17:34Z",
+   "pushed_at": "2026-12-22T15:37:37Z",
    "created_at": "2018-04-13T17:50:41Z",
    "description": "Structural variant toolkit for VCFs",
    "topics": [
@@ -2156,34 +2227,33 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 65,
-   "rank": 64
+   "rank": 66
   },
   {
-   "name": "swappy",
-   "full_name": "jtheoof/swappy",
-   "slug": "jtheoof-swappy",
-   "url": "https://github.com/jtheoof/swappy",
-   "owner": "jtheoof",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/90020?v=4",
-   "stars": 1533,
-   "forks": 67,
-   "open_issues": 35,
-   "language": "C",
-   "license": "MIT",
-   "pushed_at": "2026-11-08T20:52:05Z",
-   "created_at": "2019-11-19T05:21:04Z",
-   "description": "A Wayland native snapshot editing tool, inspired by Snappy on macOS",
+   "name": "bofire",
+   "full_name": "experimental-design/bofire",
+   "slug": "experimental-design-bofire",
+   "url": "https://github.com/experimental-design/bofire",
+   "owner": "experimental-design",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/116543255?v=4",
+   "stars": 434,
+   "forks": 64,
+   "open_issues": 95,
+   "language": "Python",
+   "license": "BSD-3-Clause",
+   "pushed_at": "2026-12-22T13:26:48Z",
+   "created_at": "2022-10-31T17:29:42Z",
+   "description": "Experimental design and (multi-objective) bayesian optimization.",
    "topics": [
-    "annotation-tool",
-    "screenshot",
-    "snappy",
-    "snapshot",
-    "sway",
-    "wayland"
+    "active-learning",
+    "bayesian-optimization",
+    "cheminformatics",
+    "experimental-design",
+    "multiobjective-optimization"
    ],
-   "category": "Labeling & Annotation",
-   "momentum": 64,
-   "rank": 65
+   "category": "Versioning & Frameworks",
+   "momentum": 65,
+   "rank": 67
   },
   {
    "name": "universal-examprep-skill",
@@ -2192,8 +2262,8 @@
    "url": "https://github.com/ZeKaiNie/universal-examprep-skill",
    "owner": "ZeKaiNie",
    "owner_avatar": "https://avatars.githubusercontent.com/u/258440625?v=4",
-   "stars": 706,
-   "forks": 52,
+   "stars": 710,
+   "forks": 54,
    "open_issues": 1,
    "language": "Python",
    "license": "MIT",
@@ -2224,41 +2294,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 64,
-   "rank": 66
-  },
-  {
-   "name": "small-text",
-   "full_name": "webis-de/small-text",
-   "slug": "webis-de-small-text",
-   "url": "https://github.com/webis-de/small-text",
-   "owner": "webis-de",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/6121666?v=4",
-   "stars": 648,
-   "forks": 81,
-   "open_issues": 16,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-12-08T22:40:49Z",
-   "created_at": "2021-05-24T08:06:41Z",
-   "description": "Active Learning for Text Classification in Python",
-   "topics": [
-    "active-learning",
-    "deep-learning",
-    "language-models",
-    "llms",
-    "looking-for-contributors",
-    "machine-learning",
-    "natural-language-processing",
-    "nlp",
-    "python",
-    "pytorch",
-    "small-language-models",
-    "text-classification",
-    "transformers"
-   ],
-   "category": "Labeling & Annotation",
-   "momentum": 64,
-   "rank": 67
+   "rank": 68
   },
   {
    "name": "VisioFirm",
@@ -2294,59 +2330,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 64,
-   "rank": 68
-  },
-  {
-   "name": "bofire",
-   "full_name": "experimental-design/bofire",
-   "slug": "experimental-design-bofire",
-   "url": "https://github.com/experimental-design/bofire",
-   "owner": "experimental-design",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/116543255?v=4",
-   "stars": 432,
-   "forks": 64,
-   "open_issues": 93,
-   "language": "Python",
-   "license": "BSD-3-Clause",
-   "pushed_at": "2026-12-21T13:22:31Z",
-   "created_at": "2022-10-31T17:29:42Z",
-   "description": "Experimental design and (multi-objective) bayesian optimization.",
-   "topics": [
-    "active-learning",
-    "bayesian-optimization",
-    "cheminformatics",
-    "experimental-design",
-    "multiobjective-optimization"
-   ],
-   "category": "Versioning & Frameworks",
-   "momentum": 64,
    "rank": 69
-  },
-  {
-   "name": "gw",
-   "full_name": "kcleal/gw",
-   "slug": "kcleal-gw",
-   "url": "https://github.com/kcleal/gw",
-   "owner": "kcleal",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/42997789?v=4",
-   "stars": 399,
-   "forks": 12,
-   "open_issues": 0,
-   "language": "C++",
-   "license": "MIT",
-   "pushed_at": "2026-12-18T17:49:58Z",
-   "created_at": "2022-07-07T18:30:42Z",
-   "description": "Genome browser and variant annotation",
-   "topics": [
-    "annotation-tool",
-    "bam-files",
-    "cram-files",
-    "genome-browser",
-    "vcf"
-   ],
-   "category": "Labeling & Annotation",
-   "momentum": 64,
-   "rank": 70
   },
   {
    "name": "nlpcda",
@@ -2372,7 +2356,7 @@
    ],
    "category": "Augmentation",
    "momentum": 63,
-   "rank": 71
+   "rank": 70
   },
   {
    "name": "curator",
@@ -2404,7 +2388,7 @@
    ],
    "category": "Synthetic Data",
    "momentum": 63,
-   "rank": 72
+   "rank": 71
   },
   {
    "name": "data-augmentation-review",
@@ -2439,6 +2423,33 @@
     "survey"
    ],
    "category": "Augmentation",
+   "momentum": 63,
+   "rank": 72
+  },
+  {
+   "name": "swappy",
+   "full_name": "jtheoof/swappy",
+   "slug": "jtheoof-swappy",
+   "url": "https://github.com/jtheoof/swappy",
+   "owner": "jtheoof",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/90020?v=4",
+   "stars": 1533,
+   "forks": 67,
+   "open_issues": 35,
+   "language": "C",
+   "license": "MIT",
+   "pushed_at": "2026-11-08T20:52:05Z",
+   "created_at": "2019-11-19T05:21:04Z",
+   "description": "A Wayland native snapshot editing tool, inspired by Snappy on macOS",
+   "topics": [
+    "annotation-tool",
+    "screenshot",
+    "snappy",
+    "snapshot",
+    "sway",
+    "wayland"
+   ],
+   "category": "Labeling & Annotation",
    "momentum": 63,
    "rank": 73
   },
@@ -2480,7 +2491,7 @@
    "owner": "sdv-dev",
    "owner_avatar": "https://avatars.githubusercontent.com/u/59050321?v=4",
    "stars": 662,
-   "forks": 124,
+   "forks": 123,
    "open_issues": 55,
    "language": "Python",
    "license": "NOASSERTION",
@@ -2596,13 +2607,39 @@
    "rank": 78
   },
   {
+   "name": "gw",
+   "full_name": "kcleal/gw",
+   "slug": "kcleal-gw",
+   "url": "https://github.com/kcleal/gw",
+   "owner": "kcleal",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/42997789?v=4",
+   "stars": 399,
+   "forks": 12,
+   "open_issues": 0,
+   "language": "C++",
+   "license": "MIT",
+   "pushed_at": "2026-12-18T17:49:58Z",
+   "created_at": "2022-07-07T18:30:42Z",
+   "description": "Genome browser and variant annotation",
+   "topics": [
+    "annotation-tool",
+    "bam-files",
+    "cram-files",
+    "genome-browser",
+    "vcf"
+   ],
+   "category": "Labeling & Annotation",
+   "momentum": 63,
+   "rank": 79
+  },
+  {
    "name": "Construction-Hazard-Detection",
    "full_name": "yihong1120/Construction-Hazard-Detection",
    "slug": "yihong1120-construction-hazard-detection",
    "url": "https://github.com/yihong1120/Construction-Hazard-Detection",
    "owner": "yihong1120",
    "owner_avatar": "https://avatars.githubusercontent.com/u/40423264?v=4",
-   "stars": 355,
+   "stars": 356,
    "forks": 47,
    "open_issues": 1,
    "language": "Python",
@@ -2633,7 +2670,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 63,
-   "rank": 79
+   "rank": 80
   },
   {
    "name": "X-AnyLabeling-Server",
@@ -2673,7 +2710,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 63,
-   "rank": 80
+   "rank": 81
   },
   {
    "name": "SDGym",
@@ -2703,7 +2740,7 @@
    ],
    "category": "Synthetic Data",
    "momentum": 63,
-   "rank": 81
+   "rank": 82
   },
   {
    "name": "markup",
@@ -2736,7 +2773,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 62,
-   "rank": 82
+   "rank": 83
   },
   {
    "name": "dpgen",
@@ -2760,7 +2797,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 61,
-   "rank": 83
+   "rank": 84
   },
   {
    "name": "verbalized-sampling",
@@ -2795,7 +2832,7 @@
    ],
    "category": "Synthetic Data",
    "momentum": 60,
-   "rank": 84
+   "rank": 85
   },
   {
    "name": "zgi",
@@ -2804,18 +2841,18 @@
    "url": "https://github.com/zgiai/zgi",
    "owner": "zgiai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/44317354?v=4",
-   "stars": 166,
-   "forks": 18,
+   "stars": 167,
+   "forks": 19,
    "open_issues": 4,
    "language": "Go",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-21T12:08:01Z",
+   "pushed_at": "2026-12-22T05:25:17Z",
    "created_at": "2024-08-18T17:32:30Z",
    "description": "ZGI is an open-source platform for building AI applications. Its intuitive interface combines workflow design, agent orchestration, dataset management, and model integration—allowing you to quickly move from prototype to production.",
    "topics": [],
    "category": "Versioning & Frameworks",
    "momentum": 59,
-   "rank": 85
+   "rank": 86
   },
   {
    "name": "exercises-dataset",
@@ -2824,8 +2861,8 @@
    "url": "https://github.com/hasaneyldrm/exercises-dataset",
    "owner": "hasaneyldrm",
    "owner_avatar": "https://avatars.githubusercontent.com/u/28005450?v=4",
-   "stars": 24569,
-   "forks": 3150,
+   "stars": 24578,
+   "forks": 3151,
    "open_issues": 52,
    "language": "HTML",
    "license": "NOASSERTION",
@@ -2845,30 +2882,6 @@
     "workout"
    ],
    "category": "Versioning & Frameworks",
-   "momentum": 58,
-   "rank": 86
-  },
-  {
-   "name": "sdg_hub",
-   "full_name": "Red-Hat-AI-Innovation-Team/sdg_hub",
-   "slug": "red-hat-ai-innovation-team-sdg-hub",
-   "url": "https://github.com/Red-Hat-AI-Innovation-Team/sdg_hub",
-   "owner": "Red-Hat-AI-Innovation-Team",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/197450170?v=4",
-   "stars": 175,
-   "forks": 64,
-   "open_issues": 42,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-09T17:16:28Z",
-   "created_at": "2024-11-12T19:52:23Z",
-   "description": "Synthetic Data Generation Toolkit for LLMs",
-   "topics": [
-    "ai-agents",
-    "model-customization",
-    "synthetic-dataset-generation"
-   ],
-   "category": "Synthetic Data",
    "momentum": 58,
    "rank": 87
   },
@@ -2961,6 +2974,59 @@
    "rank": 90
   },
   {
+   "name": "jev-align",
+   "full_name": "sutro-sh/jev-align",
+   "slug": "sutro-sh-jev-align",
+   "url": "https://github.com/sutro-sh/jev-align",
+   "owner": "sutro-sh",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/230064936?v=4",
+   "stars": 323,
+   "forks": 26,
+   "open_issues": 1,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-04T23:12:22Z",
+   "created_at": "2026-09-19T02:12:23Z",
+   "description": "Build calibrated AI Functions from human feedback using Jev and GEPA.",
+   "topics": [
+    "active-learning",
+    "classification",
+    "cli",
+    "gepa",
+    "human-in-the-loop",
+    "jev",
+    "prompt-optimization",
+    "typesafe-ai"
+   ],
+   "category": "Versioning & Frameworks",
+   "momentum": 57,
+   "rank": 91
+  },
+  {
+   "name": "sdg_hub",
+   "full_name": "Red-Hat-AI-Innovation-Team/sdg_hub",
+   "slug": "red-hat-ai-innovation-team-sdg-hub",
+   "url": "https://github.com/Red-Hat-AI-Innovation-Team/sdg_hub",
+   "owner": "Red-Hat-AI-Innovation-Team",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/197450170?v=4",
+   "stars": 176,
+   "forks": 64,
+   "open_issues": 42,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-09T17:16:28Z",
+   "created_at": "2024-11-12T19:52:23Z",
+   "description": "Synthetic Data Generation Toolkit for LLMs",
+   "topics": [
+    "ai-agents",
+    "model-customization",
+    "synthetic-dataset-generation"
+   ],
+   "category": "Synthetic Data",
+   "momentum": 57,
+   "rank": 92
+  },
+  {
    "name": "Open3D-ML",
    "full_name": "isl-org/Open3D-ML",
    "slug": "isl-org-open3d-ml",
@@ -2989,69 +3055,7 @@
     "visualization"
    ],
    "category": "Versioning & Frameworks",
-   "momentum": 57,
-   "rank": 91
-  },
-  {
-   "name": "alice",
-   "full_name": "simoncirstoiu/alice",
-   "slug": "simoncirstoiu-alice",
-   "url": "https://github.com/simoncirstoiu/alice",
-   "owner": "simoncirstoiu",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/46245735?v=4",
-   "stars": 418,
-   "forks": 44,
-   "open_issues": 0,
-   "language": "JavaScript",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-11-07T21:58:36Z",
-   "created_at": "2026-04-19T09:32:31Z",
-   "description": "Analyse · Learn · Ingest · Curate · Export — AI-powered YOLO dataset management toolkit",
-   "topics": [
-    "ai",
-    "ai-tools",
-    "annotation",
-    "computer-vision",
-    "dataset",
-    "frigate",
-    "nvidia-cuda",
-    "nvidia-smi",
-    "nvr",
-    "object-detection",
-    "training",
-    "yolo"
-   ],
-   "category": "Labeling & Annotation",
-   "momentum": 57,
-   "rank": 92
-  },
-  {
-   "name": "jev-align",
-   "full_name": "sutro-sh/jev-align",
-   "slug": "sutro-sh-jev-align",
-   "url": "https://github.com/sutro-sh/jev-align",
-   "owner": "sutro-sh",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/230064936?v=4",
-   "stars": 323,
-   "forks": 26,
-   "open_issues": 1,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-04T23:12:22Z",
-   "created_at": "2026-09-19T02:12:23Z",
-   "description": "Build calibrated AI Functions from human feedback using Jev and GEPA.",
-   "topics": [
-    "active-learning",
-    "classification",
-    "cli",
-    "gepa",
-    "human-in-the-loop",
-    "jev",
-    "prompt-optimization",
-    "typesafe-ai"
-   ],
-   "category": "Versioning & Frameworks",
-   "momentum": 57,
+   "momentum": 56,
    "rank": 93
   },
   {
@@ -3061,7 +3065,7 @@
    "url": "https://github.com/huggingface/aisheets",
    "owner": "huggingface",
    "owner_avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
-   "stars": 1658,
+   "stars": 1657,
    "forks": 141,
    "open_issues": 13,
    "language": "TypeScript",
@@ -3088,7 +3092,7 @@
    "url": "https://github.com/xtreme1-io/xtreme1",
    "owner": "xtreme1-io",
    "owner_avatar": "https://avatars.githubusercontent.com/u/120552187?v=4",
-   "stars": 1403,
+   "stars": 1404,
    "forks": 218,
    "open_issues": 21,
    "language": "TypeScript",
@@ -3116,6 +3120,64 @@
    "category": "Labeling & Annotation",
    "momentum": 56,
    "rank": 95
+  },
+  {
+   "name": "alice",
+   "full_name": "simoncirstoiu/alice",
+   "slug": "simoncirstoiu-alice",
+   "url": "https://github.com/simoncirstoiu/alice",
+   "owner": "simoncirstoiu",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/46245735?v=4",
+   "stars": 418,
+   "forks": 43,
+   "open_issues": 0,
+   "language": "JavaScript",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-11-07T21:58:36Z",
+   "created_at": "2026-04-19T09:32:31Z",
+   "description": "Analyse · Learn · Ingest · Curate · Export — AI-powered YOLO dataset management toolkit",
+   "topics": [
+    "ai",
+    "ai-tools",
+    "annotation",
+    "computer-vision",
+    "dataset",
+    "frigate",
+    "nvidia-cuda",
+    "nvidia-smi",
+    "nvr",
+    "object-detection",
+    "training",
+    "yolo"
+   ],
+   "category": "Labeling & Annotation",
+   "momentum": 56,
+   "rank": 96
+  },
+  {
+   "name": "libact",
+   "full_name": "ntucllab/libact",
+   "slug": "ntucllab-libact",
+   "url": "https://github.com/ntucllab/libact",
+   "owner": "ntucllab",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/16298353?v=4",
+   "stars": 795,
+   "forks": 172,
+   "open_issues": 43,
+   "language": "Python",
+   "license": "BSD-2-Clause",
+   "pushed_at": "2026-10-12T07:39:54Z",
+   "created_at": "2015-12-06T17:24:38Z",
+   "description": "Pool-based active learning in Python",
+   "topics": [
+    "active-learning",
+    "machine-learning",
+    "machine-learning-library",
+    "uncertainty-sampling"
+   ],
+   "category": "Labeling & Annotation",
+   "momentum": 55,
+   "rank": 97
   },
   {
    "name": "alpamayo-coc-autolabeler",
@@ -3149,33 +3211,8 @@
     "vision-language-model"
    ],
    "category": "Labeling & Annotation",
-   "momentum": 56,
-   "rank": 96
-  },
-  {
-   "name": "libact",
-   "full_name": "ntucllab/libact",
-   "slug": "ntucllab-libact",
-   "url": "https://github.com/ntucllab/libact",
-   "owner": "ntucllab",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/16298353?v=4",
-   "stars": 795,
-   "forks": 172,
-   "open_issues": 43,
-   "language": "Python",
-   "license": "BSD-2-Clause",
-   "pushed_at": "2026-10-12T07:39:54Z",
-   "created_at": "2015-12-06T17:24:38Z",
-   "description": "Pool-based active learning in Python",
-   "topics": [
-    "active-learning",
-    "machine-learning",
-    "machine-learning-library",
-    "uncertainty-sampling"
-   ],
-   "category": "Labeling & Annotation",
    "momentum": 55,
-   "rank": 97
+   "rank": 98
   },
   {
    "name": "labelImg",
@@ -3185,7 +3222,7 @@
    "owner": "HumanSignal",
    "owner_avatar": "https://avatars.githubusercontent.com/u/48309720?v=4",
    "stars": 25006,
-   "forks": 6583,
+   "forks": 6584,
    "open_issues": 451,
    "language": "Python",
    "license": "MIT",
@@ -3205,7 +3242,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 54,
-   "rank": 98
+   "rank": 99
   },
   {
    "name": "TextAttack",
@@ -3214,7 +3251,7 @@
    "url": "https://github.com/QData/TextAttack",
    "owner": "QData",
    "owner_avatar": "https://avatars.githubusercontent.com/u/20266371?v=4",
-   "stars": 3489,
+   "stars": 3490,
    "forks": 461,
    "open_issues": 21,
    "language": "Python",
@@ -3234,7 +3271,7 @@
    ],
    "category": "Augmentation",
    "momentum": 53,
-   "rank": 99
+   "rank": 100
   },
   {
    "name": "intellagent",
@@ -3243,7 +3280,7 @@
    "url": "https://github.com/plurai-ai/intellagent",
    "owner": "plurai-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/177747177?v=4",
-   "stars": 1269,
+   "stars": 1270,
    "forks": 159,
    "open_issues": 10,
    "language": "Python",
@@ -3260,7 +3297,7 @@
    ],
    "category": "Synthetic Data",
    "momentum": 53,
-   "rank": 100
+   "rank": 101
   },
   {
    "name": "LaTeX-OCR",
@@ -3269,8 +3306,8 @@
    "url": "https://github.com/lukas-blecher/LaTeX-OCR",
    "owner": "lukas-blecher",
    "owner_avatar": "https://avatars.githubusercontent.com/u/55287601?v=4",
-   "stars": 16652,
-   "forks": 1301,
+   "stars": 16653,
+   "forks": 1300,
    "open_issues": 162,
    "language": "Python",
    "license": "MIT",
@@ -3298,7 +3335,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 52,
-   "rank": 101
+   "rank": 102
   },
   {
    "name": "easy-dataset",
@@ -3324,7 +3361,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 52,
-   "rank": 102
+   "rank": 103
   },
   {
    "name": "fg-data-synthetic",
@@ -3333,7 +3370,7 @@
    "url": "https://github.com/Data-Centric-AI-Community/fg-data-synthetic",
    "owner": "Data-Centric-AI-Community",
    "owner_avatar": "https://avatars.githubusercontent.com/u/120571122?v=4",
-   "stars": 1662,
+   "stars": 1661,
    "forks": 257,
    "open_issues": 63,
    "language": "Jupyter Notebook",
@@ -3360,7 +3397,7 @@
    ],
    "category": "Synthetic Data",
    "momentum": 52,
-   "rank": 103
+   "rank": 104
   },
   {
    "name": "fashion-mnist",
@@ -3369,8 +3406,8 @@
    "url": "https://github.com/zalandoresearch/fashion-mnist",
    "owner": "zalandoresearch",
    "owner_avatar": "https://avatars.githubusercontent.com/u/30869512?v=4",
-   "stars": 12919,
-   "forks": 3075,
+   "stars": 12918,
+   "forks": 3074,
    "open_issues": 35,
    "language": "Python",
    "license": "MIT",
@@ -3392,7 +3429,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 51,
-   "rank": 104
+   "rank": 105
   },
   {
    "name": "fastdup",
@@ -3403,7 +3440,7 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/116299338?v=4",
    "stars": 1926,
    "forks": 94,
-   "open_issues": 30,
+   "open_issues": 31,
    "language": "Python",
    "license": "NOASSERTION",
    "pushed_at": "2026-08-23T12:48:46Z",
@@ -3432,7 +3469,7 @@
    ],
    "category": "Curation & Quality",
    "momentum": 51,
-   "rank": 105
+   "rank": 106
   },
   {
    "name": "gromit-mpx",
@@ -3471,7 +3508,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 51,
-   "rank": 106
+   "rank": 107
   },
   {
    "name": "cleanlab",
@@ -3482,7 +3519,7 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/90712480?v=4",
    "stars": 11796,
    "forks": 954,
-   "open_issues": 184,
+   "open_issues": 192,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-01-13T17:39:04Z",
@@ -3512,37 +3549,6 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 50,
-   "rank": 107
-  },
-  {
-   "name": "ai-learning-coach",
-   "full_name": "chrichuang218/ai-learning-coach",
-   "slug": "chrichuang218-ai-learning-coach",
-   "url": "https://github.com/chrichuang218/ai-learning-coach",
-   "owner": "chrichuang218",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/274725680?v=4",
-   "stars": 230,
-   "forks": 10,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-10-17T15:11:24Z",
-   "created_at": "2026-06-28T08:47:16Z",
-   "description": "AI private learning coach for Codex: learn through real projects, adaptive dialogue, debugging, evidence-based mastery, and visible progress.",
-   "topics": [
-    "active-learning",
-    "agent-skills",
-    "ai-learning",
-    "chinese",
-    "codex",
-    "codex-skills",
-    "deliberate-practice",
-    "developer-tools",
-    "learning-coach",
-    "project-based-learning"
-   ],
-   "category": "Versioning & Frameworks",
-   "momentum": 50,
    "rank": 108
   },
   {
@@ -3552,7 +3558,7 @@
    "url": "https://github.com/brightmart/nlp_chinese_corpus",
    "owner": "brightmart",
    "owner_avatar": "https://avatars.githubusercontent.com/u/19634224?v=4",
-   "stars": 9947,
+   "stars": 9948,
    "forks": 1538,
    "open_issues": 23,
    "language": "",
@@ -3610,6 +3616,37 @@
    "rank": 110
   },
   {
+   "name": "ai-learning-coach",
+   "full_name": "chrichuang218/ai-learning-coach",
+   "slug": "chrichuang218-ai-learning-coach",
+   "url": "https://github.com/chrichuang218/ai-learning-coach",
+   "owner": "chrichuang218",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/274725680?v=4",
+   "stars": 231,
+   "forks": 10,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-10-17T15:11:24Z",
+   "created_at": "2026-06-28T08:47:16Z",
+   "description": "AI private learning coach for Codex: learn through real projects, adaptive dialogue, debugging, evidence-based mastery, and visible progress.",
+   "topics": [
+    "active-learning",
+    "agent-skills",
+    "ai-learning",
+    "chinese",
+    "codex",
+    "codex-skills",
+    "deliberate-practice",
+    "developer-tools",
+    "learning-coach",
+    "project-based-learning"
+   ],
+   "category": "Versioning & Frameworks",
+   "momentum": 49,
+   "rank": 111
+  },
+  {
    "name": "pandas-datareader",
    "full_name": "pydata/pandas-datareader",
    "slug": "pydata-pandas-datareader",
@@ -3642,7 +3679,30 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 48,
-   "rank": 111
+   "rank": 112
+  },
+  {
+   "name": "quickdraw-dataset",
+   "full_name": "googlecreativelab/quickdraw-dataset",
+   "slug": "googlecreativelab-quickdraw-dataset",
+   "url": "https://github.com/googlecreativelab/quickdraw-dataset",
+   "owner": "googlecreativelab",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/4741861?v=4",
+   "stars": 6790,
+   "forks": 1099,
+   "open_issues": 32,
+   "language": "",
+   "license": "NOASSERTION",
+   "pushed_at": "2025-03-11T00:12:28Z",
+   "created_at": "2017-05-09T18:28:32Z",
+   "description": "Documentation on how to access and use the Quick, Draw! Dataset.",
+   "topics": [
+    "dataset",
+    "quickdraw-dataset"
+   ],
+   "category": "Versioning & Frameworks",
+   "momentum": 47,
+   "rank": 113
   },
   {
    "name": "EnterpriseRAG-Bench",
@@ -3651,8 +3711,8 @@
    "url": "https://github.com/onyx-dot-app/EnterpriseRAG-Bench",
    "owner": "onyx-dot-app",
    "owner_avatar": "https://avatars.githubusercontent.com/u/131946000?v=4",
-   "stars": 670,
-   "forks": 81,
+   "stars": 671,
+   "forks": 82,
    "open_issues": 14,
    "language": "",
    "license": "MIT",
@@ -3681,31 +3741,8 @@
     "synthetic-data-generation"
    ],
    "category": "Synthetic Data",
-   "momentum": 48,
-   "rank": 112
-  },
-  {
-   "name": "quickdraw-dataset",
-   "full_name": "googlecreativelab/quickdraw-dataset",
-   "slug": "googlecreativelab-quickdraw-dataset",
-   "url": "https://github.com/googlecreativelab/quickdraw-dataset",
-   "owner": "googlecreativelab",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/4741861?v=4",
-   "stars": 6790,
-   "forks": 1099,
-   "open_issues": 32,
-   "language": "",
-   "license": "NOASSERTION",
-   "pushed_at": "2025-03-11T00:12:28Z",
-   "created_at": "2017-05-09T18:28:32Z",
-   "description": "Documentation on how to access and use the Quick, Draw! Dataset.",
-   "topics": [
-    "dataset",
-    "quickdraw-dataset"
-   ],
-   "category": "Versioning & Frameworks",
    "momentum": 47,
-   "rank": 113
+   "rank": 114
   },
   {
    "name": "AlignLedger",
@@ -3716,7 +3753,7 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/48509899?v=4",
    "stars": 100,
    "forks": 0,
-   "open_issues": 2,
+   "open_issues": 1,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-10-29T04:58:55Z",
@@ -3740,7 +3777,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 47,
-   "rank": 114
+   "rank": 115
   },
   {
    "name": "VLM-AutoYOLO",
@@ -3777,7 +3814,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 46,
-   "rank": 115
+   "rank": 116
   },
   {
    "name": "transformer",
@@ -3802,7 +3839,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 45,
-   "rank": 116
+   "rank": 117
   },
   {
    "name": "img2dataset",
@@ -3830,7 +3867,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 45,
-   "rank": 117
+   "rank": 118
   },
   {
    "name": "CLUEDatasetSearch",
@@ -3865,7 +3902,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 45,
-   "rank": 118
+   "rank": 119
   },
   {
    "name": "VoTT",
@@ -3900,7 +3937,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 45,
-   "rank": 119
+   "rank": 120
   },
   {
    "name": "Chinese-Names-Corpus",
@@ -3926,7 +3963,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 45,
-   "rank": 120
+   "rank": 121
   },
   {
    "name": "sql-translator",
@@ -3956,7 +3993,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 45,
-   "rank": 121
+   "rank": 122
   },
   {
    "name": "CLUE",
@@ -3965,9 +4002,9 @@
    "url": "https://github.com/CLUEbenchmark/CLUE",
    "owner": "CLUEbenchmark",
    "owner_avatar": "https://avatars.githubusercontent.com/u/58067509?v=4",
-   "stars": 4285,
+   "stars": 4283,
    "forks": 543,
-   "open_issues": 82,
+   "open_issues": 83,
    "language": "Python",
    "license": "",
    "pushed_at": "2026-02-06T11:41:17Z",
@@ -3992,7 +4029,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 45,
-   "rank": 122
+   "rank": 123
   },
   {
    "name": "Surface-Defect-Detection",
@@ -4001,7 +4038,7 @@
    "url": "https://github.com/Charmve/Surface-Defect-Detection",
    "owner": "Charmve",
    "owner_avatar": "https://avatars.githubusercontent.com/u/29084184?v=4",
-   "stars": 4174,
+   "stars": 4175,
    "forks": 613,
    "open_issues": 16,
    "language": "Python",
@@ -4024,7 +4061,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 45,
-   "rank": 123
+   "rank": 124
   },
   {
    "name": "neosync",
@@ -4064,7 +4101,7 @@
    ],
    "category": "Synthetic Data",
    "momentum": 45,
-   "rank": 124
+   "rank": 125
   },
   {
    "name": "dataset",
@@ -4095,7 +4132,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 44,
-   "rank": 125
+   "rank": 126
   },
   {
    "name": "face.evoLVe",
@@ -4104,7 +4141,7 @@
    "url": "https://github.com/ZhaoJ9014/face.evoLVe",
    "owner": "ZhaoJ9014",
    "owner_avatar": "https://avatars.githubusercontent.com/u/25601090?v=4",
-   "stars": 3596,
+   "stars": 3597,
    "forks": 754,
    "open_issues": 96,
    "language": "Python",
@@ -4136,7 +4173,7 @@
    ],
    "category": "Augmentation",
    "momentum": 44,
-   "rank": 126
+   "rank": 127
   },
   {
    "name": "text",
@@ -4163,7 +4200,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 44,
-   "rank": 127
+   "rank": 128
   },
   {
    "name": "docta",
@@ -4191,7 +4228,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 44,
-   "rank": 128
+   "rank": 129
   },
   {
    "name": "waymo-open-dataset",
@@ -4200,7 +4237,7 @@
    "url": "https://github.com/waymo-research/waymo-open-dataset",
    "owner": "waymo-research",
    "owner_avatar": "https://avatars.githubusercontent.com/u/49494974?v=4",
-   "stars": 3449,
+   "stars": 3450,
    "forks": 700,
    "open_issues": 218,
    "language": "Python",
@@ -4214,7 +4251,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 44,
-   "rank": 129
+   "rank": 130
   },
   {
    "name": "LLMDataHub",
@@ -4223,7 +4260,7 @@
    "url": "https://github.com/Zjh-819/LLMDataHub",
    "owner": "Zjh-819",
    "owner_avatar": "https://avatars.githubusercontent.com/u/75557474?v=4",
-   "stars": 3423,
+   "stars": 3424,
    "forks": 235,
    "open_issues": 5,
    "language": "",
@@ -4239,7 +4276,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 44,
-   "rank": 130
+   "rank": 131
   },
   {
    "name": "webdataset",
@@ -4265,7 +4302,7 @@
    ],
    "category": "Augmentation",
    "momentum": 43,
-   "rank": 131
+   "rank": 132
   },
   {
    "name": "covid-chestxray-dataset",
@@ -4292,7 +4329,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 43,
-   "rank": 132
+   "rank": 133
   },
   {
    "name": "3D-PointCloud",
@@ -4324,7 +4361,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 43,
-   "rank": 133
+   "rank": 134
   },
   {
    "name": "whylogs",
@@ -4333,7 +4370,7 @@
    "url": "https://github.com/whylabs/whylogs",
    "owner": "whylabs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/56651354?v=4",
-   "stars": 2843,
+   "stars": 2844,
    "forks": 148,
    "open_issues": 4,
    "language": "Jupyter Notebook",
@@ -4363,7 +4400,7 @@
    ],
    "category": "Curation & Quality",
    "momentum": 43,
-   "rank": 134
+   "rank": 135
   },
   {
    "name": "cloud-annotations",
@@ -4392,7 +4429,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 42,
-   "rank": 135
+   "rank": 136
   },
   {
    "name": "gopup",
@@ -4422,7 +4459,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 42,
-   "rank": 136
+   "rank": 137
   },
   {
    "name": "CodeSearchNet",
@@ -4463,7 +4500,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 42,
-   "rank": 137
+   "rank": 138
   },
   {
    "name": "modAL",
@@ -4493,7 +4530,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 42,
-   "rank": 138
+   "rank": 139
   },
   {
    "name": "coco-annotator",
@@ -4502,7 +4539,7 @@
    "url": "https://github.com/jsbroks/coco-annotator",
    "owner": "jsbroks",
    "owner_avatar": "https://avatars.githubusercontent.com/u/24920936?v=4",
-   "stars": 2290,
+   "stars": 2289,
    "forks": 475,
    "open_issues": 260,
    "language": "Vue",
@@ -4527,7 +4564,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 41,
-   "rank": 139
+   "rank": 140
   },
   {
    "name": "voice_datasets",
@@ -4566,7 +4603,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 41,
-   "rank": 140
+   "rank": 141
   },
   {
    "name": "ogb",
@@ -4591,7 +4628,7 @@
    ],
    "category": "Versioning & Frameworks",
    "momentum": 41,
-   "rank": 141
+   "rank": 142
   },
   {
    "name": "universal-data-tool",
@@ -4600,7 +4637,7 @@
    "url": "https://github.com/UniversalDataTool/universal-data-tool",
    "owner": "UniversalDataTool",
    "owner_avatar": "https://avatars.githubusercontent.com/u/45975928?v=4",
-   "stars": 2070,
+   "stars": 2069,
    "forks": 201,
    "open_issues": 169,
    "language": "JavaScript",
@@ -4632,7 +4669,7 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 41,
-   "rank": 142
+   "rank": 143
   },
   {
    "name": "DB-GPT-Hub",
@@ -4663,7 +4700,7 @@
    ],
    "category": "Collections & Hubs",
    "momentum": 41,
-   "rank": 143
+   "rank": 144
   },
   {
    "name": "myvision",
@@ -4704,43 +4741,6 @@
    ],
    "category": "Labeling & Annotation",
    "momentum": 41,
-   "rank": 144
-  },
-  {
-   "name": "diffgram",
-   "full_name": "diffgram/diffgram",
-   "slug": "diffgram-diffgram",
-   "url": "https://github.com/diffgram/diffgram",
-   "owner": "diffgram",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/41310671?v=4",
-   "stars": 1910,
-   "forks": 132,
-   "open_issues": 488,
-   "language": "Python",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-06-22T07:33:28Z",
-   "created_at": "2018-09-06T21:04:23Z",
-   "description": "The AI Datastore for Schemas, BLOBs, and Predictions. Use with your apps or integrate built-in Human Supervision, Data Workflow, and UI Catalog to get the most value out of your AI Data.",
-   "topics": [
-    "annotation",
-    "annotation-tool",
-    "annotations",
-    "data",
-    "data-analytics",
-    "data-annotation",
-    "data-science",
-    "datasets",
-    "datastore",
-    "deep-learning",
-    "image-annotation",
-    "kubernetes",
-    "labeling",
-    "machine-learning",
-    "training-data",
-    "video-annotation"
-   ],
-   "category": "Labeling & Annotation",
-   "momentum": 40,
    "rank": 145
   },
   {
@@ -4822,7 +4822,7 @@
    "url": "https://github.com/shuttle-hq/synth",
    "owner": "shuttle-hq",
    "owner_avatar": "https://avatars.githubusercontent.com/u/54710151?v=4",
-   "stars": 1486,
+   "stars": 1487,
    "forks": 109,
    "open_issues": 98,
    "language": "Rust",
@@ -4851,7 +4851,7 @@
    "url": "https://github.com/code-kern-ai/refinery",
    "owner": "code-kern-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/75880306?v=4",
-   "stars": 1473,
+   "stars": 1472,
    "forks": 74,
    "open_issues": 70,
    "language": "Python",
@@ -4915,7 +4915,7 @@
    "url": "https://github.com/abreheret/PixelAnnotationTool",
    "owner": "abreheret",
    "owner_avatar": "https://avatars.githubusercontent.com/u/7152894?v=4",
-   "stars": 1457,
+   "stars": 1458,
    "forks": 308,
    "open_issues": 23,
    "language": "C++",
@@ -4949,7 +4949,7 @@
    "url": "https://github.com/zhanlaoban/EDA_NLP_for_Chinese",
    "owner": "zhanlaoban",
    "owner_avatar": "https://avatars.githubusercontent.com/u/10583569?v=4",
-   "stars": 1378,
+   "stars": 1377,
    "forks": 234,
    "open_issues": 17,
    "language": "Python",
@@ -4976,7 +4976,7 @@
    "url": "https://github.com/evolvent-ai/RSIBench-Data",
    "owner": "evolvent-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/252840856?v=4",
-   "stars": 192,
+   "stars": 194,
    "forks": 9,
    "open_issues": 7,
    "language": "Shell",
@@ -4996,7 +4996,7 @@
    "url": "https://github.com/cleanlab/cleanvision",
    "owner": "cleanlab",
    "owner_avatar": "https://avatars.githubusercontent.com/u/90712480?v=4",
-   "stars": 1218,
+   "stars": 1219,
    "forks": 88,
    "open_issues": 45,
    "language": "Python",
@@ -5218,7 +5218,7 @@
    "owner": "jiesutd",
    "owner_avatar": "https://avatars.githubusercontent.com/u/9111828?v=4",
    "stars": 1074,
-   "forks": 297,
+   "forks": 296,
    "open_issues": 17,
    "language": "Python",
    "license": "Apache-2.0",
@@ -5252,7 +5252,7 @@
    "url": "https://github.com/chenzifan1995/gnn-credit-fraud-networks",
    "owner": "chenzifan1995",
    "owner_avatar": "https://avatars.githubusercontent.com/u/32641448?v=4",
-   "stars": 1003,
+   "stars": 1001,
    "forks": 8,
    "open_issues": 11,
    "language": "Python",
@@ -6057,7 +6057,7 @@
    "url": "https://github.com/synyi/poplar",
    "owner": "synyi",
    "owner_avatar": "https://avatars.githubusercontent.com/u/17823774?v=4",
-   "stars": 529,
+   "stars": 528,
    "forks": 137,
    "open_issues": 67,
    "language": "TypeScript",
